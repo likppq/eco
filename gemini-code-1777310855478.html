@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Екологія | Майбутнє планети</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-green: #2d6a4f;
+            --light-green: #95d5b2;
+            --accent-lime: #d8f3dc;
+            --dark-forest: #1b4332;
+            --white: #ffffff;
+            --smoke: #f8f9fa;
+        }
+
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--smoke);
+            color: var(--dark-forest);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                        url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            text-align: center;
+            padding: 120px 20px;
+        }
+
+        header h1 {
+            font-size: 4rem;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+        }
+
+        nav {
+            background: var(--primary-green);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: center;
+            padding: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            color: var(--accent-lime);
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+            font-size: 1.1rem;
+        }
+
+        nav a:hover {
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        section {
+            background: var(--white);
+            margin: 40px 0;
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            transition: transform 0.3s;
+        }
+
+        section:hover {
+            transform: scale(1.02);
+        }
+
+        section:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .content {
+            flex: 1;
+        }
+
+        h2 {
+            color: var(--primary-green);
+            font-size: 2.2rem;
+            margin-top: 0;
+            border-bottom: 3px solid var(--light-green);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .img-box {
+            flex: 1;
+            text-align: center;
+        }
+
+        svg {
+            width: 100%;
+            max-width: 320px;
+            filter: drop-shadow(0 12px 20px rgba(0,0,0,0.15));
+        }
+
+        ul, ol {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 12px;
+        }
+
+        #contact {
+            text-align: center;
+            display: block;
+            background: var(--dark-forest);
+            color: white;
+        }
+
+        #contact h2 {
+            color: var(--light-green);
+            border-color: var(--white);
+        }
+
+        .email-link {
+            color: var(--light-green);
+            font-size: 1.5rem;
+            text-decoration: none;
+            border: 2px dashed var(--light-green);
+            padding: 10px 20px;
+            border-radius: 10px;
+            display: inline-block;
+            margin-top: 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: #0b1a13;
+            color: var(--light-green);
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            section, section:nth-child(even) {
+                flex-direction: column;
+                padding: 30px;
+            }
+            header h1 { font-size: 2.5rem; }
+            nav { flex-wrap: wrap; }
+            nav a { margin: 5px 10px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Екологія</h1>
+    <p style="font-size: 1.4rem;">Відновимо гармонію з природою разом 🌿</p>
+</header>
+
+<nav>
+    <a href="#about">Про екологію</a>
+    <a href="#problems">Проблеми</a>
+    <a href="#solutions">Вирішення</a>
+    <a href="#contact">Контакти</a>
+</nav>
+
+<div class="container">
+    
+    <section id="about">
+        <div class="content">
+            <h2>Що таке екологія?</h2>
+            <p>Екологія — це не просто наука, це спосіб мислення. Вона вивчає, як кожна квітка, комаха та людина взаємодіють у межах єдиного живого організму — нашої Землі.</p>
+            <p>Сьогодні розуміння екологічних процесів є критичним для виживання людства, оскільки наші ресурси обмежені, а вплив на клімат став безпрецедентним.</p>
+        </div>
+        <div class="img-box">
+            <svg viewBox="0 0 200 240" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" style="stop-color:#b7e4c7;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#2d6a4f;stop-opacity:1" />
+                    </linearGradient>
+                </defs>
+                <path d="M100 200 Q 105 215, 95 230" stroke="#4a3728" stroke-width="4" fill="none" stroke-linecap="round"/>
+                <path d="M100 20 
+                         Q115 35 130 45 Q145 55 152 75 Q160 90 168 120 Q168 140 165 145 Q160 160 155 170 Q145 180 138 185 Q128 193 118 198 Q110 203 100 205 
+                         Q90 203 82 198 Q72 193 62 185 Q55 180 45 170 Q40 160 35 145 Q32 140 32 120 Q35 90 38 95 Q42 85 48 75 Q55 65 58 60 Q70 45 82 38 Q90 35 100 20 Z" 
+                      fill="url(#leafGrad)" stroke="#1b4332" stroke-width="1"/>
+                <path d="M100 25 L 100 200" stroke="#1b4332" stroke-width="1.5" opacity="0.3" fill="none"/>
+                <g stroke="#d8f3dc" stroke-width="1.2" opacity="0.5">
+                    <path d="M100 50 L135 65 M100 50 L65 65"/>
+                    <path d="M100 85 L155 105 M100 85 L45 105"/>
+                    <path d="M100 120 L160 145 M100 120 L40 145"/>
+                    <path d="M100 155 L145 180 M100 155 L55 180"/>
+                </g>
+            </svg>
+        </div>
+    </section>
+
+    <section id="problems">
+        <div class="content">
+            <h2>Глобальні проблеми</h2>
+            <ul>
+                <li><strong>Забруднення повітря:</strong> Викиди CO2 змінюють склад атмосфери.</li>
+                <li><strong>Океанічний пластик:</strong> Щорічно мільйони тонн відходів потрапляють у воду.</li>
+                <li><strong>Дефорестація:</strong> Втрата лісів — це втрата "легень" планети.</li>
+                <li><strong>Втрата біорізноманіття:</strong> Зникнення видів руйнує екосистеми.</li>
+            </ul>
+        </div>
+        <div class="img-box">
+            <svg viewBox="0 0 200 200">
+                <rect x="30" y="100" width="140" height="60" fill="#4a4e69" />
+                <rect x="50" y="50" width="30" height="50" fill="#22223b" />
+                <rect x="120" y="60" width="30" height="40" fill="#22223b" />
+                <path d="M55 40 Q 70 10 90 30 T 130 20" fill="none" stroke="gray" stroke-width="8" opacity="0.6"/>
+                <path d="M125 50 Q 140 20 160 40" fill="none" stroke="gray" stroke-width="6" opacity="0.4"/>
+            </svg>
+        </div>
+    </section>
+
+    <section id="solutions">
+        <div class="content">
+            <h2>Як ми можемо допомогти?</h2>
+            <p>Маленькі кроки кожного призводять до великих змін у масштабах планети:</p>
+            <ol>
+                <li><strong>Zero Waste:</strong> Мінімізуйте використання одноразового пластику.</li>
+                <li><strong>Відновлювана енергія:</strong> Підтримуйте перехід на сонце та вітер.</li>
+                <li><strong>Свідоме споживання:</strong> Купуйте лише те, що справді потрібно.</li>
+                <li><strong>Озеленення:</strong> Садіть дерева та дбайте про локальні парки.</li>
+            </ol>
+        </div>
+        <div class="img-box">
+            <svg viewBox="0 0 200 200">
+                <rect x="92" y="120" width="16" height="50" rx="5" fill="#582f0e"/>
+                <circle cx="100" cy="85" r="45" fill="#2d6a4f"/>
+                <circle cx="75" cy="80" r="35" fill="#40916c"/>
+                <circle cx="125" cy="80" r="35" fill="#52b788"/>
+                <circle cx="100" cy="55" r="30" fill="#74c69d"/>
+                <circle cx="85" cy="70" r="3" fill="#ff4d6d"/>
+                <circle cx="115" cy="90" r="3" fill="#ff4d6d"/>
+                <circle cx="100" cy="100" r="3" fill="#ff4d6d"/>
+            </svg>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Станьте частиною змін</h2>
+        <p>Маєте ідею еко-проєкту або хочете приєднатися до нашої спільноти?</p>
+        <a href="mailto:m444@elint.com.ua" class="email-link">m444@elint.com.ua</a>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 Екологічна Варта. Побудовано з любов'ю до природи 🌱</p>
+    <p>Використовуйте ресурси відповідально.</p>
+</footer>
+
+</body>
+</html>
